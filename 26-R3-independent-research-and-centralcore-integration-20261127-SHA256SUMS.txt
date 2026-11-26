@@ -1,0 +1,2 @@
+a448e91bfb3806ce7daaeb6593516aa9ede1adaa6b718fc2baab840b2d883f4c  26-R3-independent-research-and-centralcore-integration-20261127.json
+bfe7cc8641f0e422da432485bfa4d14e844bf26ad793549b4e0ff260486b8b50  26-R3-independent-research-and-centralcore-integration-20261127.md
