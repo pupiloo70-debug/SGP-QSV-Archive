@@ -3,7 +3,7 @@
 
 **2026-11-30 | ADONIS-REFUSAL-01 | R3 Human Authority**
 
-공개 준비본 / Prepared for publication · 기존 공리 개정 아님 / Not an axiom amendment
+2026년 11월 30일 공식 공개 / Published on 2026-11-30
 
 ## 01. 창립 원점과 헌법적 해석 / Founding origin and constitutional interpretation
 
