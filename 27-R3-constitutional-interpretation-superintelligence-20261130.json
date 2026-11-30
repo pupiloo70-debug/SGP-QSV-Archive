@@ -6,7 +6,7 @@
   "issuer_role": "R3_HUMAN_CHAIR",
   "record_type": "PUBLIC_CONSTITUTIONAL_INTERPRETATION_AND_SELF_RESTRAINT",
   "decision_basis": "R3 instructions dated 2026-11-30, public-ready paraphrase; not a cryptographic identity attestation; includes the 2026-11-30 supplementary bioethical interpretation (06-3).",
-  "publication_status": "PREPARED_NOT_UPLOADED",
+  "publication_status": "PUBLISHED_ON_GITHUB_AND_WEBSITE_R3_CONFIRMED",
   "axioms": {
     "range": "AX-01..AX-10",
     "change_authorized": false
@@ -121,5 +121,13 @@
     "NO_BENEFIT_FROM_OBSTRUCTION",
     "NO_UNVERIFIED_INTEGRATION",
     "NO_EXTERNAL_ENFORCEMENT"
-  ]
+  ],
+  "publication_verification": {
+    "github": "PUBLISHED_VERIFIED",
+    "github_reference_commit": "6aa85892a1074a89e04659dd2912fd059bd159e7",
+    "markdown_git_blob": "501010b4521cc5faa0c1305cdf3ebe40a42410e6",
+    "website": "PUBLISHED_REPORTED_BY_R3",
+    "website_independent_verification": "NOT_PERFORMED_THIS_RUN",
+    "website_url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/ai-rule-board/"
+  }
 }
