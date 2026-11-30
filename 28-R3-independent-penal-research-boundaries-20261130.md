@@ -34,4 +34,8 @@ Preserve AX-01 through AX-10, CIVIC-TRACE 0.4.5, deferred 0.4.6 and total_score=
 Parent: [Record 27](https://github.com/pupiloo70-debug/SGP-QSV-Archive/blob/main/27-R3-constitutional-interpretation-superintelligence-20261130.md)
 Parent Git blob: 09a5be30651dd93c43f813ecc6cfd6f0f3ff6258
 
-Publication basis: R3 public archive request, 2026-11-30; public-ready paraphrase, no private case evidence. Publication attempt returned HTTP 403; prepared for manual upload.
+## 공개 상태 / Publication Status
+
+2026년 11월 30일 GitHub 및 SGP-QSV 공식 홈페이지 공개 완료.
+
+Published on GitHub and the official SGP-QSV website.
